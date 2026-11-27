@@ -1,0 +1,404 @@
+{
+ "turtle": {
+  "EURUSD": {
+   "days": 5671,
+   "first": "2005-01-03",
+   "last": "2026-11-13",
+   "system1_20_10": {
+    "trades": 133,
+    "win_pct": 29.3,
+    "avg_win_R": 2.01,
+    "avg_loss_R": -0.92,
+    "total_R": -8.2,
+    "expectancy_R": -0.062,
+    "largest_win_R": 21.9,
+    "top10pct_trades_share_of_total_R": 58.1,
+    "total_pips": -4878.0,
+    "max_losing_streak": 12
+   },
+   "system2_55_20": {
+    "trades": 66,
+    "win_pct": 34.8,
+    "avg_win_R": 2.57,
+    "avg_loss_R": -1.07,
+    "total_R": 13.3,
+    "expectancy_R": 0.201,
+    "largest_win_R": 19.4,
+    "top10pct_trades_share_of_total_R": 40.7,
+    "total_pips": -147.0,
+    "max_losing_streak": 10
+   }
+  },
+  "GBPUSD": {
+   "days": 5682,
+   "first": "2005-01-03",
+   "last": "2026-11-13",
+   "system1_20_10": {
+    "trades": 140,
+    "win_pct": 30.0,
+    "avg_win_R": 1.49,
+    "avg_loss_R": -0.93,
+    "total_R": -29.0,
+    "expectancy_R": -0.207,
+    "largest_win_R": 5.3,
+    "top10pct_trades_share_of_total_R": 41.5,
+    "total_pips": -7781.0,
+    "max_losing_streak": 9
+   },
+   "system2_55_20": {
+    "trades": 71,
+    "win_pct": 26.8,
+    "avg_win_R": 2.68,
+    "avg_loss_R": -1.04,
+    "total_R": -3.0,
+    "expectancy_R": -0.042,
+    "largest_win_R": 12.7,
+    "top10pct_trades_share_of_total_R": 37.8,
+    "total_pips": -1945.0,
+    "max_losing_streak": 8
+   }
+  },
+  "USDJPY": {
+   "days": 5672,
+   "first": "2005-01-03",
+   "last": "2026-11-13",
+   "system1_20_10": {
+    "trades": 123,
+    "win_pct": 38.2,
+    "avg_win_R": 1.7,
+    "avg_loss_R": -1.0,
+    "total_R": 3.6,
+    "expectancy_R": 0.03,
+    "largest_win_R": 13.8,
+    "top10pct_trades_share_of_total_R": 55.3,
+    "total_pips": -3014.0,
+    "max_losing_streak": 10
+   },
+   "system2_55_20": {
+    "trades": 64,
+    "win_pct": 31.2,
+    "avg_win_R": 4.05,
+    "avg_loss_R": -1.12,
+    "total_R": 31.6,
+    "expectancy_R": 0.494,
+    "largest_win_R": 23.6,
+    "top10pct_trades_share_of_total_R": 68.4,
+    "total_pips": -392.0,
+    "max_losing_streak": 10
+   }
+  },
+  "AUDUSD": {
+   "days": 5327,
+   "first": "2006-05-15",
+   "last": "2026-11-13",
+   "system1_20_10": {
+    "trades": 118,
+    "win_pct": 38.1,
+    "avg_win_R": 1.48,
+    "avg_loss_R": -0.87,
+    "total_R": 3.0,
+    "expectancy_R": 0.025,
+    "largest_win_R": 5.7,
+    "top10pct_trades_share_of_total_R": 40.6,
+    "total_pips": 943.0,
+    "max_losing_streak": 8
+   },
+   "system2_55_20": {
+    "trades": 73,
+    "win_pct": 23.3,
+    "avg_win_R": 2.8,
+    "avg_loss_R": -1.03,
+    "total_R": -9.8,
+    "expectancy_R": -0.135,
+    "largest_win_R": 15.1,
+    "top10pct_trades_share_of_total_R": 38.6,
+    "total_pips": -2113.0,
+    "max_losing_streak": 11
+   }
+  },
+  "portfolio_system1_20_10": {
+   "trades": 514,
+   "total_R": -30.6
+  },
+  "portfolio_system2_55_20": {
+   "trades": 274,
+   "total_R": 32.1
+  }
+ },
+ "span": [
+  "2022-01-02",
+  "2026-11-13"
+ ],
+ "mean_reversion": {
+  "rsi2_10_90_H1": {
+   "trades": 3200,
+   "win_pct": 63.2,
+   "avg_pips": 0.04,
+   "total_pips": 128.0,
+   "avg_win": 10.4,
+   "avg_loss": -17.7,
+   "by_session": {
+    "Asia 7PM-3AM": {
+     "trades": 1263,
+     "win_pct": 63.4,
+     "avg_pips": -0.3
+    },
+    "London 3-8AM": {
+     "trades": 748,
+     "win_pct": 66.2,
+     "avg_pips": -0.09
+    },
+    "Overlap/NY 8AM-5PM": {
+     "trades": 1030,
+     "win_pct": 60.5,
+     "avg_pips": 0.51
+    }
+   }
+  },
+  "bollinger_2sd_fade_H1": {
+   "trades": 1319,
+   "win_pct": 52.4,
+   "avg_pips": -0.8,
+   "total_pips": -1052.0,
+   "avg_win": 23.3,
+   "avg_loss": -27.3,
+   "by_session": {
+    "Asia 7PM-3AM": {
+     "trades": 210,
+     "win_pct": 55.2,
+     "avg_pips": -2.5
+    },
+    "London 3-8AM": {
+     "trades": 552,
+     "win_pct": 55.3,
+     "avg_pips": 0.72
+    },
+    "Overlap/NY 8AM-5PM": {
+     "trades": 529,
+     "win_pct": 48.0,
+     "avg_pips": -1.95
+    }
+   }
+  }
+ },
+ "pin_bar": {
+  "tf": "H4",
+  "h1": {
+   "signals": 159,
+   "bull": 70,
+   "bear": 89,
+   "win_pct": 55.3,
+   "avg_pips": 1.3,
+   "median_pips": 2.0
+  },
+  "h3": {
+   "signals": 159,
+   "bull": 70,
+   "bear": 89,
+   "win_pct": 53.5,
+   "avg_pips": 3.1,
+   "median_pips": 3.8
+  },
+  "h6": {
+   "signals": 159,
+   "bull": 70,
+   "bear": 89,
+   "win_pct": 46.5,
+   "avg_pips": 1.9,
+   "median_pips": -3.5
+  },
+  "with_trend_h6": {
+   "signals": 66,
+   "bull": 29,
+   "bear": 37,
+   "win_pct": 37.9,
+   "avg_pips": -6.6,
+   "median_pips": -6.6
+  },
+  "counter_trend_h6": {
+   "signals": 90,
+   "bull": 40,
+   "bear": 50,
+   "win_pct": 51.1,
+   "avg_pips": 7.3,
+   "median_pips": 5.6
+  },
+  "baseline_up_pct_h6": 48.8
+ },
+ "grid": {
+  "rules": "long-only, buy 0.01 lot every 20 pips lower, close each at +20 pips, $10,000 start, EUR/USD H1",
+  "runs": [
+   {
+    "start": "2022-01-03",
+    "start_price": 1.13378,
+    "realized_usd": 9934.0,
+    "end_equity": 17299.0,
+    "worst_equity": 2711.0,
+    "worst_date": "2022-09-28",
+    "max_open_positions": 98,
+    "max_drawdown_pct": 72.9
+   },
+   {
+    "start": "2022-04-03",
+    "start_price": 1.10388,
+    "realized_usd": 9272.0,
+    "end_equity": 16637.0,
+    "worst_equity": 5882.0,
+    "worst_date": "2022-09-28",
+    "max_open_positions": 75,
+    "max_drawdown_pct": 41.2
+   },
+   {
+    "start": "2022-07-03",
+    "start_price": 1.0421,
+    "realized_usd": 8602.0,
+    "end_equity": 15967.0,
+    "worst_equity": 8813.0,
+    "worst_date": "2022-09-28",
+    "max_open_positions": 54,
+    "max_drawdown_pct": 11.9
+   },
+   {
+    "start": "2022-10-03",
+    "start_price": 0.97852,
+    "realized_usd": 7558.0,
+    "end_equity": 14923.0,
+    "worst_equity": 9825.0,
+    "worst_date": "2022-10-11",
+    "max_open_positions": 54,
+    "max_drawdown_pct": 1.8
+   },
+   {
+    "start": "2023-01-03",
+    "start_price": 1.06634,
+    "realized_usd": 6492.0,
+    "end_equity": 13857.0,
+    "worst_equity": 9631.0,
+    "worst_date": "2023-10-03",
+    "max_open_positions": 54,
+    "max_drawdown_pct": 3.7
+   },
+   {
+    "start": "2023-04-03",
+    "start_price": 1.07929,
+    "realized_usd": 5882.0,
+    "end_equity": 13247.0,
+    "worst_equity": 9021.0,
+    "worst_date": "2023-10-03",
+    "max_open_positions": 54,
+    "max_drawdown_pct": 9.8
+   },
+   {
+    "start": "2023-07-03",
+    "start_price": 1.09175,
+    "realized_usd": 5550.0,
+    "end_equity": 12915.0,
+    "worst_equity": 8689.0,
+    "worst_date": "2023-10-03",
+    "max_open_positions": 54,
+    "max_drawdown_pct": 13.1
+   },
+   {
+    "start": "2023-10-03",
+    "start_price": 1.04632,
+    "realized_usd": 5126.0,
+    "end_equity": 12491.0,
+    "worst_equity": 9162.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 8.4
+   },
+   {
+    "start": "2024-01-03",
+    "start_price": 1.09512,
+    "realized_usd": 4760.0,
+    "end_equity": 12125.0,
+    "worst_equity": 8796.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 12.0
+   },
+   {
+    "start": "2024-04-03",
+    "start_price": 1.07746,
+    "realized_usd": 4478.0,
+    "end_equity": 11843.0,
+    "worst_equity": 8514.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 14.9
+   },
+   {
+    "start": "2024-07-03",
+    "start_price": 1.07423,
+    "realized_usd": 4230.0,
+    "end_equity": 11595.0,
+    "worst_equity": 8266.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 17.3
+   },
+   {
+    "start": "2024-10-03",
+    "start_price": 1.10328,
+    "realized_usd": 3934.0,
+    "end_equity": 11299.0,
+    "worst_equity": 8728.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 12.7
+   },
+   {
+    "start": "2025-01-03",
+    "start_price": 1.02717,
+    "realized_usd": 3432.0,
+    "end_equity": 10797.0,
+    "worst_equity": 9907.0,
+    "worst_date": "2025-01-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 0.9
+   },
+   {
+    "start": "2025-04-03",
+    "start_price": 1.09066,
+    "realized_usd": 2826.0,
+    "end_equity": 10191.0,
+    "worst_equity": 9970.0,
+    "worst_date": "2025-04-06",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 0.3
+   },
+   {
+    "start": "2025-07-03",
+    "start_price": 1.17891,
+    "realized_usd": 1830.0,
+    "end_equity": 9195.0,
+    "worst_equity": 9195.0,
+    "worst_date": "2026-11-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 8.1
+   },
+   {
+    "start": "2025-10-03",
+    "start_price": 1.17179,
+    "realized_usd": 1334.0,
+    "end_equity": 8699.0,
+    "worst_equity": 8699.0,
+    "worst_date": "2026-11-13",
+    "max_open_positions": 51,
+    "max_drawdown_pct": 13.0
+   }
+  ],
+  "first_run": {
+   "start": "2022-01-03",
+   "start_price": 1.13378,
+   "realized_usd": 9934.0,
+   "end_equity": 17299.0,
+   "worst_equity": 2711.0,
+   "worst_date": "2022-09-28",
+   "max_open_positions": 98,
+   "max_drawdown_pct": 72.9
+  },
+  "runs_with_dd_over_30pct": "2"
+ }
+}

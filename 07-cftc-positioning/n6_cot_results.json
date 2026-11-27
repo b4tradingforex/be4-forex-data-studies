@@ -1,0 +1,94 @@
+{
+ "EUR": {
+  "weeks": 564,
+  "from": "2015-11-03",
+  "to": "2026-08-18",
+  "all": {
+   "n": 564,
+   "r4_mean": 0.07,
+   "r12_mean": 0.16,
+   "r12_up_pct": 48
+  },
+  "crowded_long": {
+   "n": 53,
+   "r4_mean": 0.46,
+   "r12_mean": 0.87,
+   "r12_up_pct": 55
+  },
+  "crowded_short": {
+   "n": 27,
+   "r4_mean": -0.13,
+   "r12_mean": 0.06,
+   "r12_up_pct": 37
+  }
+ },
+ "JPY": {
+  "weeks": 564,
+  "from": "2015-11-03",
+  "to": "2026-08-18",
+  "all": {
+   "n": 564,
+   "r4_mean": -0.14,
+   "r12_mean": -0.46,
+   "r12_up_pct": 42
+  },
+  "crowded_long": {
+   "n": 55,
+   "r4_mean": 0.65,
+   "r12_mean": -0.35,
+   "r12_up_pct": 51
+  },
+  "crowded_short": {
+   "n": 33,
+   "r4_mean": 0.06,
+   "r12_mean": -0.78,
+   "r12_up_pct": 36
+  }
+ },
+ "GBP": {
+  "weeks": 564,
+  "from": "2015-11-03",
+  "to": "2026-08-18",
+  "all": {
+   "n": 564,
+   "r4_mean": -0.05,
+   "r12_mean": -0.15,
+   "r12_up_pct": 51
+  },
+  "crowded_long": {
+   "n": 25,
+   "r4_mean": -1.81,
+   "r12_mean": -0.58,
+   "r12_up_pct": 52
+  },
+  "crowded_short": {
+   "n": 20,
+   "r4_mean": -0.66,
+   "r12_mean": -2.64,
+   "r12_up_pct": 35
+  }
+ },
+ "AUD": {
+  "weeks": 564,
+  "from": "2015-11-03",
+  "to": "2026-08-18",
+  "all": {
+   "n": 564,
+   "r4_mean": 0.03,
+   "r12_mean": 0.04,
+   "r12_up_pct": 47
+  },
+  "crowded_long": {
+   "n": 40,
+   "r4_mean": -0.77,
+   "r12_mean": -0.96,
+   "r12_up_pct": 40
+  },
+  "crowded_short": {
+   "n": 29,
+   "r4_mean": -0.26,
+   "r12_mean": -1.6,
+   "r12_up_pct": 34
+  }
+ }
+}

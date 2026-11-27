@@ -1,0 +1,5 @@
+raw_m1/
+raw_histdata/
+raw/
+*.zip
+__pycache__/

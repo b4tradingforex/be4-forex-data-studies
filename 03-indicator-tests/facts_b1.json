@@ -1,0 +1,178 @@
+{
+ "span": [
+  "2022-01-02",
+  "2026-11-13"
+ ],
+ "bars": {
+  "H1": 29530,
+  "H4": 7604,
+  "D1": 1283
+ },
+ "stochastic": {
+  "tf": "H4",
+  "horizon_bars": 6,
+  "baseline": {
+   "up_pct": 48.8,
+   "avg_abs_pips": 38.4
+  },
+  "plain": {
+   "signals": 694,
+   "long": 367,
+   "short": 327,
+   "win_pct": 51.4,
+   "avg_pips": 1.0
+  },
+  "with_200sma_trend_filter": {
+   "signals": 239,
+   "long": 126,
+   "short": 113,
+   "win_pct": 49.8,
+   "avg_pips": 2.3
+  },
+  "against_trend": {
+   "signals": 436,
+   "long": 231,
+   "short": 205,
+   "win_pct": 52.8,
+   "avg_pips": 0.7
+  },
+  "pct_time_K_below20": 20.4,
+  "pct_time_K_above80": 17.7
+ },
+ "adx": {
+  "tf": "H4",
+  "horizon_bars": 6,
+  "by_adx": {
+   "adx_below_20": {
+    "bars": 2609,
+    "pct_time": 34.3,
+    "continue_pct": 51.9,
+    "avg_abs_next6_pips": 39.9
+   },
+   "adx_20_25": {
+    "bars": 1583,
+    "pct_time": 20.8,
+    "continue_pct": 49.3,
+    "avg_abs_next6_pips": 38.2
+   },
+   "adx_25_40": {
+    "bars": 2564,
+    "pct_time": 33.9,
+    "continue_pct": 49.2,
+    "avg_abs_next6_pips": 38.2
+   },
+   "adx_above_40": {
+    "bars": 829,
+    "pct_time": 11.0,
+    "continue_pct": 43.9,
+    "avg_abs_next6_pips": 34.8
+   }
+  },
+  "di_cross_adx25": {
+   "signals": 121,
+   "long": 58,
+   "short": 63,
+   "win_pct": 39.7,
+   "avg_pips": -2.0
+  },
+  "di_cross_any": {
+   "signals": 667,
+   "long": 333,
+   "short": 334,
+   "win_pct": 46.8,
+   "avg_pips": -1.6
+  }
+ },
+ "ma_cross": {
+  "H1_ema_9_21": {
+   "trades": 1298,
+   "win_pct": 27.9,
+   "total_pips": -2525.0,
+   "avg_win": 53.4,
+   "avg_loss": -23.3,
+   "largest_win": 402.0,
+   "pct_trades_lose_more_than_0": 72.1
+  },
+  "H4_ema_20_50": {
+   "trades": 150,
+   "win_pct": 31.3,
+   "total_pips": -296.0,
+   "avg_win": 143.9,
+   "avg_loss": -68.5,
+   "largest_win": 551.0,
+   "pct_trades_lose_more_than_0": 68.7
+  },
+  "D1_sma_50_200": {
+   "trades": 8,
+   "win_pct": 12.5,
+   "total_pips": -2926.0,
+   "avg_win": 257.9,
+   "avg_loss": -454.8,
+   "largest_win": 258.0,
+   "pct_trades_lose_more_than_0": 87.5
+  },
+  "buy_hold_pips": 1231.0,
+  "golden_cross_dates": [
+   "2022-12-28",
+   "2024-01-03",
+   "2024-08-19",
+   "2025-04-14"
+  ],
+  "death_cross_dates": [
+   "2023-09-28",
+   "2024-05-12",
+   "2024-11-25",
+   "2026-04-05"
+  ]
+ },
+ "divergence": {
+  "tf": "H4",
+  "rsi": 14,
+  "baseline6": {
+   "up_pct": 48.8,
+   "avg_abs_pips": 38.4
+  },
+  "h6": {
+   "signals": 101,
+   "long": 57,
+   "short": 44,
+   "win_pct": 61.4,
+   "avg_pips": 7.4
+  },
+  "h12": {
+   "signals": 101,
+   "long": 57,
+   "short": 44,
+   "win_pct": 60.4,
+   "avg_pips": 10.9
+  },
+  "h3": {
+   "signals": 101,
+   "long": 57,
+   "short": 44,
+   "win_pct": 56.4,
+   "avg_pips": 4.3
+  },
+  "macd_h6": {
+   "signals": 211,
+   "long": 112,
+   "short": 99,
+   "win_pct": 55.9,
+   "avg_pips": 6.4
+  }
+ },
+ "supertrend": {
+  "tf": "H4",
+  "atr": 10,
+  "mult": 3,
+  "trades": 207,
+  "win_pct": 36.7,
+  "total_pips": -1024.0,
+  "avg_win": 109.4,
+  "avg_loss": -71.3,
+  "largest_win": 381.0,
+  "whipsaw_pct_lost_more_than_1atr": 53.6,
+  "median_atr_pips": 27.2,
+  "trades_per_year": 42.6
+ }
+}

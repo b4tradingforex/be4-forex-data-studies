@@ -1,0 +1,96 @@
+{
+ "kelly": {
+  "win_rate": 0.4,
+  "payoff": 2.0,
+  "kelly_fraction_pct": 10.0,
+  "trades": 300,
+  "paths": 10000,
+  "full_kelly": {
+   "fraction_pct": 10.0,
+   "median_final_multiple": 18.42,
+   "pct_paths_below_start": 10.5,
+   "pct_paths_hit_50pct_drawdown": 99.9,
+   "median_max_drawdown_pct": 83.8
+  },
+  "half_kelly": {
+   "fraction_pct": 5.0,
+   "median_final_multiple": 9.07,
+   "pct_paths_below_start": 3.2,
+   "pct_paths_hit_50pct_drawdown": 66.3,
+   "median_max_drawdown_pct": 55.0
+  },
+  "fixed_2pct": {
+   "fraction_pct": 2.0,
+   "median_final_multiple": 2.92,
+   "pct_paths_below_start": 1.3,
+   "pct_paths_hit_50pct_drawdown": 0.9,
+   "median_max_drawdown_pct": 25.5
+  },
+  "fixed_1pct": {
+   "fraction_pct": 1.0,
+   "median_final_multiple": 1.76,
+   "pct_paths_below_start": 1.1,
+   "pct_paths_hit_50pct_drawdown": 0.0,
+   "median_max_drawdown_pct": 13.4
+  },
+  "double_kelly": {
+   "fraction_pct": 20.0,
+   "median_final_multiple": 1.23,
+   "pct_paths_below_start": 47.9,
+   "pct_paths_hit_50pct_drawdown": 100.0,
+   "median_max_drawdown_pct": 99.4
+  },
+  "overestimated_edge": {
+   "true_win_rate": 0.35,
+   "true_kelly_pct": 2.5,
+   "betting_10pct": {
+    "fraction_pct": 10.0,
+    "median_final_multiple": 0.25,
+    "pct_paths_below_start": 71.6,
+    "pct_paths_hit_50pct_drawdown": 100.0,
+    "median_max_drawdown_pct": 96.3
+   },
+   "betting_1pct": {
+    "fraction_pct": 1.0,
+    "median_final_multiple": 1.13,
+    "pct_paths_below_start": 30.0,
+    "pct_paths_hit_50pct_drawdown": 0.2,
+    "median_max_drawdown_pct": 20.3
+   }
+  }
+ },
+ "supply_demand": {
+  "tf": "H4",
+  "zones_first_retest": 172,
+  "demand": 92,
+  "supply": 80,
+  "median_zone_width_pips": 21.1,
+  "median_atr_pips": 29.1,
+  "median_reward_to_risk": 1.09,
+  "zones": {
+   "n": 172,
+   "decided": 172,
+   "target_first_pct": 55.8,
+   "expectancy_R": 0.159
+  },
+  "random_baseline": {
+   "n": 860,
+   "decided": 858,
+   "target_first_pct": 46.4,
+   "expectancy_R": -0.026
+  },
+  "demand_only": {
+   "n": 92,
+   "decided": 92,
+   "target_first_pct": 60.9,
+   "expectancy_R": 0.272
+  },
+  "supply_only": {
+   "n": 80,
+   "decided": 80,
+   "target_first_pct": 50.0,
+   "expectancy_R": 0.029
+  },
+  "breakeven_target_first_pct": 47.8
+ }
+}
